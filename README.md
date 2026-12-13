@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/utilities-web-banner-dark.png">
+  <img alt="utilities-web" src="art/utilities-web-banner-light.png">
+</picture>
+
 # Web Utilities
 > A fluent interface for interacting with web sites, page content and URLs.
 
