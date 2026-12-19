@@ -3,9 +3,6 @@
   <img alt="utilities-web" src="art/utilities-web-banner-light.png">
 </picture>
 
-# Web Utilities
-> A fluent interface for interacting with web sites, page content and URLs.
-
 [![Latest Stable Version](https://poser.pugx.org/myerscode/utilities-web/v/stable)](https://packagist.org/packages/myerscode/utilities-web)
 [![Total Downloads](https://poser.pugx.org/myerscode/utilities-web/downloads)](https://packagist.org/packages/myerscode/utilities-web)
 [![PHP Version Require](http://poser.pugx.org/myerscode/utilities-web/require/php)](https://packagist.org/packages/myerscode/utilities-web)
