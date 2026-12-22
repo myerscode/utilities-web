@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Myerscode\Utilities\Web;
 
 use Symfony\Component\HttpClient\HttpClient;
