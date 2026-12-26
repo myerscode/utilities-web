@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 namespace Myerscode\Utilities\Web\Resource;
 
 use Symfony\Component\DomCrawler\Crawler;

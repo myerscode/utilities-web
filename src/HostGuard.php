@@ -13,7 +13,7 @@ final class HostGuard
     /**
      * Ranges not covered by FILTER_FLAG_NO_PRIV_RANGE | FILTER_FLAG_NO_RES_RANGE
      */
-    private const EXTRA_BLOCKED = [
+    private const array EXTRA_BLOCKED = [
         '100.64.0.0/10', // CGNAT
         '192.0.0.0/24', // IETF protocol assignments
         '198.18.0.0/15', // benchmarking

@@ -366,7 +366,7 @@ class ResponseUtility
         }
 
         $http = Http::new($url);
-        $host = (string) $http->getHost();
+        $host = $http->getHost();
         $port = $http->getPort();
         $ip = str_contains($ips[0], ':') ? '[' . $ips[0] . ']' : $ips[0];
 
